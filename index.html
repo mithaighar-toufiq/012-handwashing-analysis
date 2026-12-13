@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#012 Handwashing Analysis — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+<svg viewBox="0 0 64 64" aria-label="Handwashing logo"><path d="M32 5 C32 5 13 27 13 40 a19 19 0 0 0 38 0 C51 27 32 5 32 5Z" fill="none" stroke="#7fd4de" stroke-width="4"/><path d="M23 42 a9 9 0 0 0 9 9" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg>
+<div><h1>#012 &nbsp;Handwashing Analysis</h1><div class="sub">Intermediate &middot; Sample-data analysis dashboard</div></div>
+</header>
+<main>
+<div class="notice"><strong>SAMPLE DATA:</strong> This dashboard analyses a fictional, locally generated sample dataset (8 weeks x 4 settings). It is not real survey/health data and must not be used for medical or public-health decisions.</div>
+<section class="filters">
+<div><label for="setting">Setting</label><select id="setting"><option value="">All settings</option><option>School</option><option>Clinic</option><option>Home</option><option>Office</option></select></div>
+<div><label for="weekFrom">From week</label><select id="weekFrom"></select></div>
+<div><label for="weekTo">To week</label><select id="weekTo"></select></div>
+<button id="csvBtn">Download filtered CSV</button>
+</section>
+<div id="msg" role="alert" style="color:#9c2b1d;min-height:20px"></div>
+<section class="stats" id="stats"></section>
+<section class="charts">
+<div class="card"><h2>Average wash duration by week</h2><p class="hint">Seconds per wash. Dashed line = 20-second guideline reference.</p><canvas id="barChart" width="520" height="260"></canvas></div>
+<div class="card"><h2>Soap-use rate by week</h2><p class="hint">Percentage of observed washes that used soap.</p><canvas id="lineChart" width="520" height="260"></canvas></div>
+</section>
+<section class="card" style="margin-bottom:16px"><h2>Computed insights</h2><ul id="insights"></ul></section>
+<section class="card"><h2>Weekly summary table</h2><div id="tableWrap" style="overflow-x:auto"></div></section>
+</main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script>
+</body></html>
